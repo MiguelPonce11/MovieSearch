@@ -6,8 +6,29 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A71031F82F7C58C600D8B721 /* MovieListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031F62F7C492000D8B721 /* MovieListView.swift */; };
+		A71031F92F7C58D900D8B721 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031F22F7C485D00D8B721 /* Constants.swift */; };
+		A71031FA2F7C58DF00D8B721 /* MovieService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031F42F7C48EC00D8B721 /* MovieService.swift */; };
+		A71031FB2F7C58E600D8B721 /* ErrorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031F72F7C558400D8B721 /* ErrorView.swift */; };
+		A71031FC2F7C58EF00D8B721 /* MovieViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031F52F7C490800D8B721 /* MovieViewModel.swift */; };
+		A71031FF2F7C7A1200D8B721 /* SeachViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71031FE2F7C7A0700D8B721 /* SeachViewModel.swift */; };
+		A71032012F7C7A7100D8B721 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032002F7C7A6500D8B721 /* HomeView.swift */; };
+		A71032052F7C850900D8B721 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032042F7C850200D8B721 /* Media.swift */; };
+		A71032072F7C856400D8B721 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032062F7C855D00D8B721 /* DetailView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		A71031D72F7C3C1800D8B721 /* MovieSearch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MovieSearch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A71031F22F7C485D00D8B721 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		A71031F42F7C48EC00D8B721 /* MovieService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieService.swift; sourceTree = "<group>"; };
+		A71031F52F7C490800D8B721 /* MovieViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieViewModel.swift; sourceTree = "<group>"; };
+		A71031F62F7C492000D8B721 /* MovieListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieListView.swift; sourceTree = "<group>"; };
+		A71031F72F7C558400D8B721 /* ErrorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ErrorView.swift; sourceTree = "<group>"; };
+		A71031FE2F7C7A0700D8B721 /* SeachViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SeachViewModel.swift; sourceTree = "<group>"; };
+		A71032002F7C7A6500D8B721 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A71032042F7C850200D8B721 /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		A71032062F7C855D00D8B721 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +53,11 @@
 		A71031CE2F7C3C1800D8B721 = {
 			isa = PBXGroup;
 			children = (
+				A71031F12F7C481700D8B721 /* Utilities */,
+				A71031EF2F7C47ED00D8B721 /* Services */,
+				A71031EE2F7C47DF00D8B721 /* Views */,
+				A71031EC2F7C47C900D8B721 /* ViewModels */,
+				A71031EB2F7C47BE00D8B721 /* Models */,
 				A71031D92F7C3C1800D8B721 /* MovieSearch */,
 				A71031D82F7C3C1800D8B721 /* Products */,
 			);
@@ -43,6 +69,50 @@
 				A71031D72F7C3C1800D8B721 /* MovieSearch.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A71031EB2F7C47BE00D8B721 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A71032042F7C850200D8B721 /* Media.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A71031EC2F7C47C900D8B721 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A71031FE2F7C7A0700D8B721 /* SeachViewModel.swift */,
+				A71031F52F7C490800D8B721 /* MovieViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A71031EE2F7C47DF00D8B721 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A71032062F7C855D00D8B721 /* DetailView.swift */,
+				A71032002F7C7A6500D8B721 /* HomeView.swift */,
+				A71031F72F7C558400D8B721 /* ErrorView.swift */,
+				A71031F62F7C492000D8B721 /* MovieListView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A71031EF2F7C47ED00D8B721 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A71031F42F7C48EC00D8B721 /* MovieService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A71031F12F7C481700D8B721 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				A71031F22F7C485D00D8B721 /* Constants.swift */,
+			);
+			path = Utilities;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -119,6 +189,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A71032052F7C850900D8B721 /* Media.swift in Sources */,
+				A71032072F7C856400D8B721 /* DetailView.swift in Sources */,
+				A71031FB2F7C58E600D8B721 /* ErrorView.swift in Sources */,
+				A71031FF2F7C7A1200D8B721 /* SeachViewModel.swift in Sources */,
+				A71032012F7C7A7100D8B721 /* HomeView.swift in Sources */,
+				A71031F82F7C58C600D8B721 /* MovieListView.swift in Sources */,
+				A71031F92F7C58D900D8B721 /* Constants.swift in Sources */,
+				A71031FC2F7C58EF00D8B721 /* MovieViewModel.swift in Sources */,
+				A71031FA2F7C58DF00D8B721 /* MovieService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
