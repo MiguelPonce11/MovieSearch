@@ -6,12 +6,22 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct MovieSearchApp: App {
+    @StateObject private var authVM = AuthViewModel()
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            if authVM.isAuthenticated {
+                ContentView()
+                    .environmentObject(authVM) // Inyectamos el VM en la app
+            } else {
+                LoginView()
+                    .environmentObject(authVM) // Inyectamos el VM en el login
+            }
         }
+        .modelContainer(for: User.self)
     }
 }

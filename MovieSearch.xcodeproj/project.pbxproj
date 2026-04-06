@@ -16,6 +16,9 @@
 		A71032012F7C7A7100D8B721 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032002F7C7A6500D8B721 /* HomeView.swift */; };
 		A71032052F7C850900D8B721 /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032042F7C850200D8B721 /* Media.swift */; };
 		A71032072F7C856400D8B721 /* DetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032062F7C855D00D8B721 /* DetailView.swift */; };
+		A71032092F84462700D8B721 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = A71032082F84462200D8B721 /* User.swift */; };
+		A710320B2F84464900D8B721 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A710320A2F84464100D8B721 /* AuthViewModel.swift */; };
+		A710320D2F84467400D8B721 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A710320C2F84466C00D8B721 /* LoginView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -29,6 +32,9 @@
 		A71032002F7C7A6500D8B721 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A71032042F7C850200D8B721 /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
 		A71032062F7C855D00D8B721 /* DetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailView.swift; sourceTree = "<group>"; };
+		A71032082F84462200D8B721 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		A710320A2F84464100D8B721 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		A710320C2F84466C00D8B721 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -74,6 +80,7 @@
 		A71031EB2F7C47BE00D8B721 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				A71032082F84462200D8B721 /* User.swift */,
 				A71032042F7C850200D8B721 /* Media.swift */,
 			);
 			path = Models;
@@ -82,6 +89,7 @@
 		A71031EC2F7C47C900D8B721 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				A710320A2F84464100D8B721 /* AuthViewModel.swift */,
 				A71031FE2F7C7A0700D8B721 /* SeachViewModel.swift */,
 				A71031F52F7C490800D8B721 /* MovieViewModel.swift */,
 			);
@@ -91,6 +99,7 @@
 		A71031EE2F7C47DF00D8B721 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				A710320C2F84466C00D8B721 /* LoginView.swift */,
 				A71032062F7C855D00D8B721 /* DetailView.swift */,
 				A71032002F7C7A6500D8B721 /* HomeView.swift */,
 				A71031F72F7C558400D8B721 /* ErrorView.swift */,
@@ -195,8 +204,11 @@
 				A71031FF2F7C7A1200D8B721 /* SeachViewModel.swift in Sources */,
 				A71032012F7C7A7100D8B721 /* HomeView.swift in Sources */,
 				A71031F82F7C58C600D8B721 /* MovieListView.swift in Sources */,
+				A710320D2F84467400D8B721 /* LoginView.swift in Sources */,
+				A71032092F84462700D8B721 /* User.swift in Sources */,
 				A71031F92F7C58D900D8B721 /* Constants.swift in Sources */,
 				A71031FC2F7C58EF00D8B721 /* MovieViewModel.swift in Sources */,
+				A710320B2F84464900D8B721 /* AuthViewModel.swift in Sources */,
 				A71031FA2F7C58DF00D8B721 /* MovieService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -6,6 +6,8 @@ import SwiftUI
 
 struct HomeView: View {
     @StateObject private var vm = SearchViewModel()
+    // Accedemos al estado global de autenticación
+    @EnvironmentObject var authVM: AuthViewModel
     
     var body: some View {
         NavigationStack {
@@ -40,6 +42,17 @@ struct HomeView: View {
             }
             .navigationTitle("Explorar")
             .searchable(text: $vm.searchText, prompt: "Ej. Inception, Batman...")
+            // BOTÓN DE CERRAR SESIÓN
+            .toolbar {
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button {
+                        authVM.logout()
+                    } label: {
+                        Image(systemName: "rectangle.portrait.and.arrow.right")
+                            .foregroundStyle(.red)
+                    }
+                }
+            }
         }
     }
 }
